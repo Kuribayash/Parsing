@@ -4,7 +4,7 @@ class Car:
         self.model = model
         self.year = year
 
-    def info(self):
+    def get_info(self):
         print(self.make, self.model,self.year)
-an1 = Car()
-an1.info()
+car = Car()
+car.get_info()
